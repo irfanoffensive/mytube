@@ -1,161 +1,85 @@
 {
- "made": "2026-12-05T17:33+00:00",
- "start": "2026-12-07",
+ "made": "2026-12-13T00:41+00:00",
+ "start": "2026-12-14",
  "writer": "topic banks",
- "youtube_trends": [],
+ "youtube_trends": [
+  {
+   "title": "Spirit v1.8 Is Now Open Source: Making Every Hour of Robot Training Data Count",
+   "views": 2370997,
+   "channel": "Spirit AI"
+  },
+  {
+   "title": "This Laptop Can Run HUGE AI Models Locally! | ASUS ProArt RTX Spark",
+   "views": 747333,
+   "channel": "Venom's Tech"
+  },
+  {
+   "title": "Switched from coding to electrical work | You finally picked a career AI can’t replace",
+   "views": 662906,
+   "channel": "Walaa Studio Code "
+  },
+  {
+   "title": "How Floyd Mayweather Lost $1 Billion, Explained Like You&#39;re 5",
+   "views": 563933,
+   "channel": "Backstory Scribbles"
+  },
+  {
+   "title": "The Uncle Nearest Scandal Explained Like You&#39;re 5",
+   "views": 525966,
+   "channel": "Backstory Scribbles"
+  },
+  {
+   "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+   "views": 433578,
+   "channel": "All-In Podcast"
+  },
+  {
+   "title": "These 6 Cheap GPUs can NOW RUN Qwen 4 35B with 400k+ Context!",
+   "views": 433489,
+   "channel": "Weights & Wonders"
+  },
+  {
+   "title": "Qwen 4, but 100% uncensored... it&#39;s insane",
+   "views": 430963,
+   "channel": "David Ondrej"
+  },
+  {
+   "title": "This 22 MB AI Can See Everything! (Mirage)",
+   "views": 355122,
+   "channel": "Better Stack"
+  },
+  {
+   "title": "How do AI Processors Work?",
+   "views": 312998,
+   "channel": "Branch Education"
+  },
+  {
+   "title": "Nano Banana 3: Built for creative work",
+   "views": 303417,
+   "channel": "Google DeepMind"
+  },
+  {
+   "title": "NVIDIA Just Gave the DGX Spark a Rival…",
+   "views": 221330,
+   "channel": "Alex Ziskind"
+  },
+  {
+   "title": "GPT-6.3 Astra HUGE Leak, DeepSeek V5 Incoming, Gemini 4 Max &amp; NEW Gemini Pixelbots! AI NEWS",
+   "views": 201024,
+   "channel": "WorldofAI"
+  },
+  {
+   "title": "New FREE local &quot;Nanobanana&quot; is here. 4K + precise editing",
+   "views": 196307,
+   "channel": "AI Search"
+  },
+  {
+   "title": "Finally, A New OpenSource Physics Solver That Changes Everything! (And It&#39;s Fast)",
+   "views": 188668,
+   "channel": "askNK"
+  }
+ ],
  "days": [
-  {
-   "date": "2026-12-05",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-05"
-   },
-   "kids": {
-    "topic": "What is training data?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "explainer": {
-    "topic": "LibreChat: a free ChatGPT-style app you host yourself",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/danny-avila/LibreChat",
-    "source_url": "https://raw.githubusercontent.com/danny-avila/LibreChat/main/README.md",
-    "planned": true,
-    "why": ""
-   },
-   "kids": {
-    "topic": "Why do banks pay interest?",
-    "area": "finance",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-07"
-   },
-   "kids": {
-    "topic": "What is AI?",
-    "area": "tech",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "explainer": {
-    "topic": "Unsloth: fine-tune your own AI model for free",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/unslothai/unsloth",
-    "source_url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md",
-    "planned": true,
-    "why": ""
-   },
-   "kids": {
-    "topic": "Can AI run on your own computer?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-09"
-   },
-   "kids": {
-    "topic": "What is money, really?",
-    "area": "finance",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "explainer": {
-    "topic": "faster-whisper: transcribe audio up to four times faster for free",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/SYSTRAN/faster-whisper",
-    "source_url": "https://raw.githubusercontent.com/SYSTRAN/faster-whisper/master/README.md",
-    "planned": true,
-    "why": ""
-   },
-   "kids": {
-    "topic": "Why does AI need lots of memory?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-11"
-   },
-   "kids": {
-    "topic": "How does a computer think?",
-    "area": "tech",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "explainer": {
-    "topic": "Continue: an open-source AI coding assistant for your editor",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/continuedev/continue",
-    "source_url": "https://raw.githubusercontent.com/continuedev/continue/main/README.md",
-    "planned": true,
-    "why": ""
-   },
-   "kids": {
-    "topic": "What is training data?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
   {
    "date": "2026-12-13",
    "explainer": {
@@ -168,6 +92,140 @@
    },
    "kids": {
     "topic": "Why do banks pay interest?",
+    "area": "finance",
+    "source": "bank",
+    "hint": "",
+    "why": "from the kids topic bank"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "explainer": {
+    "topic": "Unsloth: fine-tune your own AI model for free",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/unslothai/unsloth",
+    "source_url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md",
+    "planned": true,
+    "why": ""
+   },
+   "kids": {
+    "topic": "What is AI?",
+    "area": "tech",
+    "source": "bank",
+    "hint": "",
+    "why": "from the kids topic bank"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2026-12-15"
+   },
+   "kids": {
+    "topic": "Can AI run on your own computer?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "from the kids topic bank"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "explainer": {
+    "topic": "faster-whisper: transcribe audio up to four times faster for free",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/SYSTRAN/faster-whisper",
+    "source_url": "https://raw.githubusercontent.com/SYSTRAN/faster-whisper/master/README.md",
+    "planned": true,
+    "why": ""
+   },
+   "kids": {
+    "topic": "What is money, really?",
+    "area": "finance",
+    "source": "bank",
+    "hint": "",
+    "why": "from the kids topic bank"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2026-12-17"
+   },
+   "kids": {
+    "topic": "Why does AI need lots of memory?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "from the kids topic bank"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "explainer": {
+    "topic": "Continue: an open-source AI coding assistant for your editor",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/continuedev/continue",
+    "source_url": "https://raw.githubusercontent.com/continuedev/continue/main/README.md",
+    "planned": true,
+    "why": ""
+   },
+   "kids": {
+    "topic": "How does a computer think?",
+    "area": "tech",
+    "source": "bank",
+    "hint": "",
+    "why": "from the kids topic bank"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2026-12-19"
+   },
+   "kids": {
+    "topic": "What is training data?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "from the kids topic bank"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "explainer": {
+    "topic": "LibreChat: a free ChatGPT-style app you host yourself",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/danny-avila/LibreChat",
+    "source_url": "https://raw.githubusercontent.com/danny-avila/LibreChat/main/README.md",
+    "planned": true,
+    "why": ""
+   },
+   "kids": {
+    "topic": "What is a loan?",
     "area": "finance",
     "source": "bank",
     "hint": "",
