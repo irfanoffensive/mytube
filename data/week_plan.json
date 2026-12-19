@@ -1,199 +1,9 @@
 {
- "made": "2026-12-13T00:41+00:00",
- "start": "2026-12-14",
- "writer": "topic banks",
- "youtube_trends": [
-  {
-   "title": "Spirit v1.8 Is Now Open Source: Making Every Hour of Robot Training Data Count",
-   "views": 2370997,
-   "channel": "Spirit AI"
-  },
-  {
-   "title": "This Laptop Can Run HUGE AI Models Locally! | ASUS ProArt RTX Spark",
-   "views": 747333,
-   "channel": "Venom's Tech"
-  },
-  {
-   "title": "Switched from coding to electrical work | You finally picked a career AI can’t replace",
-   "views": 662906,
-   "channel": "Walaa Studio Code "
-  },
-  {
-   "title": "How Floyd Mayweather Lost $1 Billion, Explained Like You&#39;re 5",
-   "views": 563933,
-   "channel": "Backstory Scribbles"
-  },
-  {
-   "title": "The Uncle Nearest Scandal Explained Like You&#39;re 5",
-   "views": 525966,
-   "channel": "Backstory Scribbles"
-  },
-  {
-   "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
-   "views": 433578,
-   "channel": "All-In Podcast"
-  },
-  {
-   "title": "These 6 Cheap GPUs can NOW RUN Qwen 4 35B with 400k+ Context!",
-   "views": 433489,
-   "channel": "Weights & Wonders"
-  },
-  {
-   "title": "Qwen 4, but 100% uncensored... it&#39;s insane",
-   "views": 430963,
-   "channel": "David Ondrej"
-  },
-  {
-   "title": "This 22 MB AI Can See Everything! (Mirage)",
-   "views": 355122,
-   "channel": "Better Stack"
-  },
-  {
-   "title": "How do AI Processors Work?",
-   "views": 312998,
-   "channel": "Branch Education"
-  },
-  {
-   "title": "Nano Banana 3: Built for creative work",
-   "views": 303417,
-   "channel": "Google DeepMind"
-  },
-  {
-   "title": "NVIDIA Just Gave the DGX Spark a Rival…",
-   "views": 221330,
-   "channel": "Alex Ziskind"
-  },
-  {
-   "title": "GPT-6.3 Astra HUGE Leak, DeepSeek V5 Incoming, Gemini 4 Max &amp; NEW Gemini Pixelbots! AI NEWS",
-   "views": 201024,
-   "channel": "WorldofAI"
-  },
-  {
-   "title": "New FREE local &quot;Nanobanana&quot; is here. 4K + precise editing",
-   "views": 196307,
-   "channel": "AI Search"
-  },
-  {
-   "title": "Finally, A New OpenSource Physics Solver That Changes Everything! (And It&#39;s Fast)",
-   "views": 188668,
-   "channel": "askNK"
-  }
- ],
+ "made": "2026-12-19T14:46+00:00",
+ "start": "2026-12-21",
+ "writer": "gemini:gemini-3.5-flash-lite",
+ "youtube_trends": [],
  "days": [
-  {
-   "date": "2026-12-13",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-13"
-   },
-   "kids": {
-    "topic": "Why do banks pay interest?",
-    "area": "finance",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-14",
-   "explainer": {
-    "topic": "Unsloth: fine-tune your own AI model for free",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/unslothai/unsloth",
-    "source_url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md",
-    "planned": true,
-    "why": ""
-   },
-   "kids": {
-    "topic": "What is AI?",
-    "area": "tech",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-15"
-   },
-   "kids": {
-    "topic": "Can AI run on your own computer?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "explainer": {
-    "topic": "faster-whisper: transcribe audio up to four times faster for free",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/SYSTRAN/faster-whisper",
-    "source_url": "https://raw.githubusercontent.com/SYSTRAN/faster-whisper/master/README.md",
-    "planned": true,
-    "why": ""
-   },
-   "kids": {
-    "topic": "What is money, really?",
-    "area": "finance",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-17"
-   },
-   "kids": {
-    "topic": "Why does AI need lots of memory?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "explainer": {
-    "topic": "Continue: an open-source AI coding assistant for your editor",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/continuedev/continue",
-    "source_url": "https://raw.githubusercontent.com/continuedev/continue/main/README.md",
-    "planned": true,
-    "why": ""
-   },
-   "kids": {
-    "topic": "How does a computer think?",
-    "area": "tech",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
   {
    "date": "2026-12-19",
    "explainer": {
@@ -230,6 +40,142 @@
     "source": "bank",
     "hint": "",
     "why": "from the kids topic bank"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2026-12-21"
+   },
+   "kids": {
+    "topic": "Why do some delivery companies race to get packages faster?",
+    "area": "tech",
+    "source": "plan",
+    "hint": "Imagine two mail carriers trying to win a footrace, but one has roller skates.",
+    "why": "Ties into the Amazon versus Walmart headline without mentioning brands."
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "explainer": {
+    "topic": "Muse-Glimmer-1.5-30B: the new AI model that reads images and text from meta-models, and can you run it at home?",
+    "kind": "trend",
+    "source": "trend",
+    "theme": "vision",
+    "summary": "Trending on Hugging Face now (584 likes, released 2026-12-10).",
+    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/raw/main/README.md",
+    "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+    "planned": true,
+    "why": "The channel's best explainer shorts and long videos are about running specific open models locally."
+   },
+   "kids": {
+    "topic": "Can AI run on your own computer?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'How do computers fix a mistake without getting mad?' rejected: same as 'How can computers stop bugs?' (0.80)"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2026-12-23"
+   },
+   "kids": {
+    "topic": "Why do some countries change their money's cost?",
+    "area": "finance",
+    "source": "plan",
+    "hint": "Picture a seesaw where moving the middle makes one side pop right up.",
+    "why": "Connects to the headline about Japan lifting interest rates."
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "explainer": {
+    "topic": "Unsloth: fine-tune your own AI model for free",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/unslothai/unsloth",
+    "source_url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md",
+    "planned": true,
+    "why": "A popular open-source tool topic that matches high-performing search intent."
+   },
+   "kids": {
+    "topic": "Why do computer games look so shiny and real now?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "Imagine painting thousands of tiny mirrors so every light bounces just right.",
+    "why": "Engages kids with gaming tech concepts simply."
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2026-12-25"
+   },
+   "kids": {
+    "topic": "Why do video games have big secret maps to explore?",
+    "area": "tech",
+    "source": "plan",
+    "hint": "Think of opening a present that has a smaller puzzle box hidden inside.",
+    "why": "Matches the gaming hype in the news without naming specific titles."
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "explainer": {
+    "topic": "Ideogram-4.6-dev-Comfy: the new AI image editor from ideogram-ai, and can you run it at home?",
+    "kind": "trend",
+    "source": "trend",
+    "theme": "image",
+    "summary": "Trending on Hugging Face now (1338 likes, released 2026-12-07).",
+    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "source_url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/raw/main/README.md",
+    "model_id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "planned": true,
+    "why": "Image generation tools like ComfyUI perform exceptionally well on the channel."
+   },
+   "kids": {
+    "topic": "Why does AI need lots of memory?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'How can a computer listen to your voice and know what you said?' rejected: same as 'How does AI hear your voice?' (0.84)"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2026-12-27"
+   },
+   "kids": {
+    "topic": "Why do digital piggy banks need extra safety locks?",
+    "area": "finance",
+    "source": "plan",
+    "hint": "Picture a treasure chest with a combination lock that changes every single day.",
+    "why": "Rides on the crypto security news themes safely."
    }
   }
  ]
