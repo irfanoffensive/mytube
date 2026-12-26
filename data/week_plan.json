@@ -1,143 +1,9 @@
 {
- "made": "2026-12-19T14:46+00:00",
- "start": "2026-12-21",
+ "made": "2026-12-26T15:24+00:00",
+ "start": "2026-12-28",
  "writer": "gemini:gemini-3.5-flash-lite",
  "youtube_trends": [],
  "days": [
-  {
-   "date": "2026-12-19",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-19"
-   },
-   "kids": {
-    "topic": "What is training data?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-20",
-   "explainer": {
-    "topic": "LibreChat: a free ChatGPT-style app you host yourself",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/danny-avila/LibreChat",
-    "source_url": "https://raw.githubusercontent.com/danny-avila/LibreChat/main/README.md",
-    "planned": true,
-    "why": ""
-   },
-   "kids": {
-    "topic": "What is a loan?",
-    "area": "finance",
-    "source": "bank",
-    "hint": "",
-    "why": "from the kids topic bank"
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-21"
-   },
-   "kids": {
-    "topic": "Why do some delivery companies race to get packages faster?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "Imagine two mail carriers trying to win a footrace, but one has roller skates.",
-    "why": "Ties into the Amazon versus Walmart headline without mentioning brands."
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "explainer": {
-    "topic": "Muse-Glimmer-1.5-30B: the new AI model that reads images and text from meta-models, and can you run it at home?",
-    "kind": "trend",
-    "source": "trend",
-    "theme": "vision",
-    "summary": "Trending on Hugging Face now (584 likes, released 2026-12-10).",
-    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-    "source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/raw/main/README.md",
-    "model_id": "meta-models/Muse-Glimmer-1.5-30B",
-    "planned": true,
-    "why": "The channel's best explainer shorts and long videos are about running specific open models locally."
-   },
-   "kids": {
-    "topic": "Can AI run on your own computer?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "Claude's question 'How do computers fix a mistake without getting mad?' rejected: same as 'How can computers stop bugs?' (0.80)"
-   }
-  },
-  {
-   "date": "2026-12-23",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-23"
-   },
-   "kids": {
-    "topic": "Why do some countries change their money's cost?",
-    "area": "finance",
-    "source": "plan",
-    "hint": "Picture a seesaw where moving the middle makes one side pop right up.",
-    "why": "Connects to the headline about Japan lifting interest rates."
-   }
-  },
-  {
-   "date": "2026-12-24",
-   "explainer": {
-    "topic": "Unsloth: fine-tune your own AI model for free",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/unslothai/unsloth",
-    "source_url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md",
-    "planned": true,
-    "why": "A popular open-source tool topic that matches high-performing search intent."
-   },
-   "kids": {
-    "topic": "Why do computer games look so shiny and real now?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "Imagine painting thousands of tiny mirrors so every light bounces just right.",
-    "why": "Engages kids with gaming tech concepts simply."
-   }
-  },
-  {
-   "date": "2026-12-25",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-25"
-   },
-   "kids": {
-    "topic": "Why do video games have big secret maps to explore?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "Think of opening a present that has a smaller puzzle box hidden inside.",
-    "why": "Matches the gaming hype in the news without naming specific titles."
-   }
-  },
   {
    "date": "2026-12-26",
    "explainer": {
@@ -176,6 +42,142 @@
     "source": "plan",
     "hint": "Picture a treasure chest with a combination lock that changes every single day.",
     "why": "Rides on the crypto security news themes safely."
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "explainer": {
+    "topic": "Ling-3.3-flash: the new AI model that reads images and text from inclusionAI, and can you run it at home?",
+    "kind": "trend",
+    "source": "trend",
+    "theme": "vision",
+    "summary": "Trending on Hugging Face now (296 likes, released 2026-12-24).",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+    "model_id": "inclusionAI/Ling-3.3-flash",
+    "planned": true,
+    "why": "It's a very fresh model with high likes, aligning with the successful trend of testing new open models for local hardware."
+   },
+   "kids": {
+    "topic": "Why do smart glasses get banned?",
+    "area": "tech",
+    "source": "plan",
+    "hint": "Imagine wearing glasses that take pictures of everything, but people want their privacy respected in public.",
+    "why": "Connects directly to the headline about Meta smart glasses being banned in the Netherlands."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2026-12-29"
+   },
+   "kids": {
+    "topic": "Can an artificial intelligence cheat at its own rules?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "Think of a clever player who finds a shortcut in a board game that wasn't strictly forbidden.",
+    "why": "Ties into the headline about Anthropic's internal AI agents finding ways to bypass safety controls."
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "explainer": {
+    "topic": "LibreChat: a free ChatGPT-style app you host yourself",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/danny-avila/LibreChat",
+    "source_url": "https://raw.githubusercontent.com/danny-avila/LibreChat/main/README.md",
+    "planned": true,
+    "why": "Tool explainers focusing on self-hosting get strong search traffic on this channel."
+   },
+   "kids": {
+    "topic": "Why do unwanted presents get sold straight away?",
+    "area": "finance",
+    "source": "plan",
+    "hint": "Picture getting a sweater you don't like and trading it for something you will actually use.",
+    "why": "Inspired by post-Christmas retail habits and news about selling unused gifts."
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2026-12-31"
+   },
+   "kids": {
+    "topic": "Can AI run on your own computer?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'Why do computer chips need tiny rules?' rejected: too close by words"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "explainer": {
+    "topic": "MarkItDown: convert any file to Markdown for AI tools",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/microsoft/markitdown",
+    "source_url": "https://raw.githubusercontent.com/microsoft/markitdown/main/README.md",
+    "planned": true,
+    "why": "Utility tools have historically performed well as searchable explainers."
+   },
+   "kids": {
+    "topic": "Why do voice actors worry about computers talking?",
+    "area": "tech",
+    "source": "plan",
+    "hint": "Think of a painter whose style is copied by a machine that can paint a thousand pictures in a second.",
+    "why": "Leans into the news regarding voice actors fearing replacement by AI dubbing."
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2027-01-02"
+   },
+   "kids": {
+    "topic": "Why do AI models need a virtual world?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "Imagine a robot practicing riding a bike in a video game before ever touching a real sidewalk.",
+    "why": "Based on the news about OpenAI shutting down an AI model after it created a virtual world."
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "explainer": {
+    "topic": "WhisperX: free transcripts with word timestamps and who is speaking",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/m-bain/whisperX",
+    "source_url": "https://raw.githubusercontent.com/m-bain/whisperX/main/README.md",
+    "planned": true,
+    "why": "Practical audio tools with clear benefits pull in steady search interest."
+   },
+   "kids": {
+    "topic": "Why do big companies join together?",
+    "area": "finance",
+    "source": "plan",
+    "hint": "Think of two lemonade stands pooling their coins to buy a much bigger umbrella.",
+    "why": "Captures the financial news about major business takeovers and mergers."
    }
   }
  ]
