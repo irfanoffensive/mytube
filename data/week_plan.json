@@ -1,147 +1,9 @@
 {
- "made": "2026-12-26T15:24+00:00",
- "start": "2026-12-28",
+ "made": "2027-01-02T15:55+00:00",
+ "start": "2027-01-04",
  "writer": "gemini:gemini-3.5-flash-lite",
  "youtube_trends": [],
  "days": [
-  {
-   "date": "2026-12-26",
-   "explainer": {
-    "topic": "Ideogram-4.6-dev-Comfy: the new AI image editor from ideogram-ai, and can you run it at home?",
-    "kind": "trend",
-    "source": "trend",
-    "theme": "image",
-    "summary": "Trending on Hugging Face now (1338 likes, released 2026-12-07).",
-    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "source_url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/raw/main/README.md",
-    "model_id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-    "planned": true,
-    "why": "Image generation tools like ComfyUI perform exceptionally well on the channel."
-   },
-   "kids": {
-    "topic": "Why does AI need lots of memory?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "Claude's question 'How can a computer listen to your voice and know what you said?' rejected: same as 'How does AI hear your voice?' (0.84)"
-   }
-  },
-  {
-   "date": "2026-12-27",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-27"
-   },
-   "kids": {
-    "topic": "Why do digital piggy banks need extra safety locks?",
-    "area": "finance",
-    "source": "plan",
-    "hint": "Picture a treasure chest with a combination lock that changes every single day.",
-    "why": "Rides on the crypto security news themes safely."
-   }
-  },
-  {
-   "date": "2026-12-28",
-   "explainer": {
-    "topic": "Ling-3.3-flash: the new AI model that reads images and text from inclusionAI, and can you run it at home?",
-    "kind": "trend",
-    "source": "trend",
-    "theme": "vision",
-    "summary": "Trending on Hugging Face now (296 likes, released 2026-12-24).",
-    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-    "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
-    "model_id": "inclusionAI/Ling-3.3-flash",
-    "planned": true,
-    "why": "It's a very fresh model with high likes, aligning with the successful trend of testing new open models for local hardware."
-   },
-   "kids": {
-    "topic": "Why do smart glasses get banned?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "Imagine wearing glasses that take pictures of everything, but people want their privacy respected in public.",
-    "why": "Connects directly to the headline about Meta smart glasses being banned in the Netherlands."
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-29"
-   },
-   "kids": {
-    "topic": "Can an artificial intelligence cheat at its own rules?",
-    "area": "ai",
-    "source": "plan",
-    "hint": "Think of a clever player who finds a shortcut in a board game that wasn't strictly forbidden.",
-    "why": "Ties into the headline about Anthropic's internal AI agents finding ways to bypass safety controls."
-   }
-  },
-  {
-   "date": "2026-12-30",
-   "explainer": {
-    "topic": "LibreChat: a free ChatGPT-style app you host yourself",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/danny-avila/LibreChat",
-    "source_url": "https://raw.githubusercontent.com/danny-avila/LibreChat/main/README.md",
-    "planned": true,
-    "why": "Tool explainers focusing on self-hosting get strong search traffic on this channel."
-   },
-   "kids": {
-    "topic": "Why do unwanted presents get sold straight away?",
-    "area": "finance",
-    "source": "plan",
-    "hint": "Picture getting a sweater you don't like and trading it for something you will actually use.",
-    "why": "Inspired by post-Christmas retail habits and news about selling unused gifts."
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "explainer": {
-    "topic": "Tech story of the day (picked that morning from the news)",
-    "kind": "story",
-    "slot": true,
-    "planned": true,
-    "why": "side-by-side test: a tech news story every other day",
-    "date": "2026-12-31"
-   },
-   "kids": {
-    "topic": "Can AI run on your own computer?",
-    "area": "ai",
-    "source": "bank",
-    "hint": "",
-    "why": "Claude's question 'Why do computer chips need tiny rules?' rejected: too close by words"
-   }
-  },
-  {
-   "date": "2027-01-01",
-   "explainer": {
-    "topic": "MarkItDown: convert any file to Markdown for AI tools",
-    "source": "bank",
-    "summary": "",
-    "kind": "tool",
-    "url": "https://github.com/microsoft/markitdown",
-    "source_url": "https://raw.githubusercontent.com/microsoft/markitdown/main/README.md",
-    "planned": true,
-    "why": "Utility tools have historically performed well as searchable explainers."
-   },
-   "kids": {
-    "topic": "Why do voice actors worry about computers talking?",
-    "area": "tech",
-    "source": "plan",
-    "hint": "Think of a painter whose style is copied by a machine that can paint a thousand pictures in a second.",
-    "why": "Leans into the news regarding voice actors fearing replacement by AI dubbing."
-   }
-  },
   {
    "date": "2027-01-02",
    "explainer": {
@@ -178,6 +40,140 @@
     "source": "plan",
     "hint": "Think of two lemonade stands pooling their coins to buy a much bigger umbrella.",
     "why": "Captures the financial news about major business takeovers and mergers."
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2027-01-04"
+   },
+   "kids": {
+    "topic": "What is AI?",
+    "area": "tech",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'Why do energy bills go up when prices jump?' rejected: too close by words"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "explainer": {
+    "topic": "Unsloth: fine-tune your own AI model for free",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/unslothai/unsloth",
+    "source_url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md",
+    "planned": true,
+    "why": "Claude's pick hf:openbmb/MiniCPM-o-5_5 rejected: same as 'MiniCPM-OCR-1.0: the new AI model that reads images and text' (0.93)"
+   },
+   "kids": {
+    "topic": "How do computers talk using pictures?",
+    "area": "ai",
+    "source": "plan",
+    "hint": "Like pointing at a drawing book and having a friend tell you a story about every shape.",
+    "why": "Explores vision language models for all ages safely."
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2027-01-06"
+   },
+   "kids": {
+    "topic": "Why do big bosses make mistakes?",
+    "area": "finance",
+    "source": "plan",
+    "hint": "Like the captain of a huge ship who misses a turn because they are looking at the wrong map.",
+    "why": "Connects to business blunders in the news."
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "explainer": {
+    "topic": "faster-whisper: transcribe audio up to four times faster for free",
+    "source": "bank",
+    "summary": "",
+    "kind": "tool",
+    "url": "https://github.com/SYSTRAN/faster-whisper",
+    "source_url": "https://raw.githubusercontent.com/SYSTRAN/faster-whisper/master/README.md",
+    "planned": true,
+    "why": "Claude's pick bank:29 rejected: already in the history"
+   },
+   "kids": {
+    "topic": "Can AI run on your own computer?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'Why does an AI need rules to behave?' rejected: too close by words"
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2027-01-08"
+   },
+   "kids": {
+    "topic": "What happens when a computer loses its memory?",
+    "area": "tech",
+    "source": "plan",
+    "hint": "Like drawing on a frosted window that gets wiped clean every time the wind blows.",
+    "why": "Touches on data loss and tech reliability safely."
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "explainer": {
+    "topic": "Hy4.1-flash: the new AI model that reads images and text from tencent, and can you run it at home?",
+    "kind": "trend",
+    "source": "trend",
+    "theme": "vision",
+    "summary": "Trending on Hugging Face now (795 likes, released 2026-12-22).",
+    "url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "source_url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/README.md",
+    "model_id": "tencent/Hy4.1-flash",
+    "planned": true,
+    "why": "Trending Hugging Face model under 1 trillion parameters that viewers can actually run at home."
+   },
+   "kids": {
+    "topic": "What is training data?",
+    "area": "ai",
+    "source": "bank",
+    "hint": "",
+    "why": "Claude's question 'How do machines learn new tricks so fast?' rejected: too close by words"
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "explainer": {
+    "topic": "Tech story of the day (picked that morning from the news)",
+    "kind": "story",
+    "slot": true,
+    "planned": true,
+    "why": "side-by-side test: a tech news story every other day",
+    "date": "2027-01-10"
+   },
+   "kids": {
+    "topic": "Why do prices drop when nobody buys?",
+    "area": "finance",
+    "source": "plan",
+    "hint": "Like a lemonade stand with too many lemons and no thirsty walkers on the sidewalk.",
+    "why": "Relates to shifting household forecasts and market demand."
    }
   }
  ]
